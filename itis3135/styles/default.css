@@ -92,6 +92,31 @@ main {
     text-align: left;
 }
 
+.home-intro {
+    align-items: start;
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 0.75fr);
+}
+
+.home-intro figure {
+    margin: 0;
+    text-align: center;
+}
+
+.home-intro figure img {
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+    max-width: 330px;
+    width: 100%;
+}
+
+.home-intro figcaption {
+    font-style: italic;
+    margin-top: 0.75rem;
+}
+
 p {
     margin: 0 auto;
     text-align: left;
@@ -199,6 +224,10 @@ footer p {
     main {
         margin-left: 0;
         margin-right: 0;
+    }
+
+    .home-intro {
+        grid-template-columns: 1fr;
     }
 
     figure img {
