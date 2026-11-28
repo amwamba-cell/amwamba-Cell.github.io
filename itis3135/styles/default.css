@@ -376,7 +376,7 @@ footer p {
 header > hr:last-child {
     margin-top: 20px;
     margin-bottom: 0;
-    width: 100%;
+    width: 90%;
 }
 
 footer {
@@ -387,6 +387,7 @@ footer {
 footer > hr:first-child {
     margin-top: 0;
     margin-bottom: 20px;
+    width: 90%;
 }
 
 /* Link feedback for pointer and keyboard navigation. */
