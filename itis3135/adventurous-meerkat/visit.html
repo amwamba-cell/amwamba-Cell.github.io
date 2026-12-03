@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find the Adventurous Meerkat Moonlight Field Club's pop-up trail meetups around the neighborhood.">
+    <title>Adventurous Meerkat: Find Us</title>
+    <link rel="stylesheet" href="styles/moonlight.css">
+</head>
+<body>
+    <!-- This div is a mount point for the shared header component, keeping navigation consistent across pages. -->
+    <div data-component="header"></div>
+    <main>
+        <article class="hero-grid">
+            <!-- This div groups the location copy into the text column beside its illustration; hero-grid controls their layout. -->
+            <div>
+                <p class="eyebrow">Where the field club goes</p>
+                <h2>Adventurous Meerkat: Find Us</h2>
+                <p>We are a traveling field station rather than a storefront. Our sample routes meet at familiar public spaces around the Charlotte area, then follow established paths with clear turn-around points and easy ways back to the trailhead.</p>
+                <p>Each event listing includes its exact meeting point, estimated walking distance, accessibility notes, and parking details. Guests receive the location before the outing so they can choose the route that suits their group.</p>
+            </div>
+            <figure>
+                <img src="../hobby/images/where.png" alt="A winding mountain path leading toward a sunset view">
+                <figcaption>We meet where a familiar path opens into a new view.</figcaption>
+            </figure>
+        </article>
+        <section>
+            <h3>Choose a sample meetup</h3>
+            <p>These fictional locations demonstrate how our event notes help guests plan ahead.</p>
+            <!-- The trail-select id connects this select to the script that refreshes the matching meetup note. -->
+            <label for="trail-select">Meetup style
+                <select id="trail-select">
+                    <option value="greenway">Creekside Greenway</option>
+                    <option value="ridge">Lookout Ridge Loop</option>
+                    <option value="garden">Moon Garden Walk</option>
+                </select>
+            </label>
+            <!-- The trail-note id marks the text the trail-select interaction refreshes. -->
+            <p id="trail-note" aria-live="polite">Meet at the paved plaza entrance. This easy route follows the creek path and has nearby parking.</p>
+        </section>
+    </main>
+    <!-- This div is a mount point for the shared footer component, keeping the designer credit consistent. -->
+    <div data-component="footer"></div>
+    <script src="scripts/site.js" defer></script>
+</body>
+</html>

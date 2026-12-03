@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the small-group twilight experiences and take-home field kits offered by the Adventurous Meerkat.">
+    <title>Adventurous Meerkat: Field Stations</title>
+    <link rel="stylesheet" href="styles/moonlight.css">
+</head>
+<body>
+    <!-- This div is a mount point for the shared header component, keeping navigation consistent across pages. -->
+    <div data-component="header"></div>
+    <main>
+        <article class="hero-grid">
+            <!-- This div groups the service copy into the text column beside its illustration; hero-grid controls their layout. -->
+            <div>
+                <p class="eyebrow">What we bring</p>
+                <h2>Adventurous Meerkat: Field Stations</h2>
+                <p>Our Twilight Loop is a relaxed, guide-led walk ending at a portable sky station with binoculars, constellation cards, and warm cider. It is designed for a handful of guests who want a little structure without turning a peaceful evening into a packed tour.</p>
+                <p>For curious observers, the Pocket Observatory adds a simple star wheel, a red-light map, and extra time to learn the seasonal sky. Every station is packed into reusable crates and set up only where local park rules allow.</p>
+            </div>
+            <figure>
+                <img src="../hobby/images/what.png" alt="An illustrated trail pack with essentials for an outdoor field station">
+                <figcaption>A small kit for a big patch of sky.</figcaption>
+            </figure>
+        </article>
+        <section>
+            <h3>Estimate a group visit</h3>
+            <p>Choose a sample station and group size to see an example total. This is a planning aid for the class project, not a live booking or payment form.</p>
+            <!-- The station-estimator id lets the script read selected options and update the live price output. -->
+            <form id="station-estimator" class="field-form">
+                <fieldset>
+                    <legend>Build a field visit</legend>
+                    <!-- The station and guests ids connect these controls to their labels and the estimator script. -->
+                    <label for="station">Choose a station
+                        <select id="station" name="station">
+                            <option value="18">Twilight Loop — $18 per guest</option>
+                            <option value="26">Pocket Observatory — $26 per guest</option>
+                        </select>
+                    </label>
+                    <label for="guests">Number of guests
+                        <input id="guests" name="guests" type="number" min="1" max="12" value="2">
+                    </label>
+                </fieldset>
+                <output aria-live="polite"></output>
+            </form>
+        </section>
+    </main>
+    <!-- This div is a mount point for the shared footer component, keeping the designer credit consistent. -->
+    <div data-component="footer"></div>
+    <script src="scripts/site.js" defer></script>
+</body>
+</html>
