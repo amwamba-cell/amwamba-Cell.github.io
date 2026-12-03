@@ -5,17 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Meet the people and playful field philosophy behind the Adventurous Meerkat Moonlight Field Club.">
     <title>Adventurous Meerkat: Our Story</title>
-    <link rel="stylesheet" href="styles/moonlight.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous" defer></script>
 </head>
 <body>
     <!-- This div is a mount point for the shared header component, keeping navigation consistent across pages. -->
-    <div data-component="header"></div>
+    <div data-include="components/header.html"></div>
     <main>
+        <h2>Adventurous Meerkat: Our Story</h2>
         <article class="hero-grid">
             <!-- This div groups the story copy into the text column beside its illustration; hero-grid controls their layout. -->
             <div>
                 <p class="eyebrow">Who we are</p>
-                <h2>Adventurous Meerkat: Our Story</h2>
                 <p>The field club began with a simple observation: plenty of people love a walk, but not everyone knows where to start once daylight fades. Our meerkat mascot is the curious lookout, always ready to spot a first star or a familiar trail marker.</p>
                 <p>We are a tiny, fictional neighborhood outfit built around a generous welcome. Guides keep groups small, share the route before setting out, and leave room for families, first-time hikers, and anyone who would rather take the scenic pace.</p>
             </div>
@@ -25,13 +27,13 @@
             </figure>
         </article>
         <section>
-            <h3>Our field rule</h3>
+            <h3>Our Field Rule</h3>
             <p>Notice more, carry out what you carry in, and let the quiet belong to everyone. That small promise shapes the way we choose routes, pack our gear, and welcome new guests.</p>
         </section>
     </main>
     <!-- This div is a mount point for the shared footer component, keeping the designer credit consistent. -->
-    <div data-component="footer"></div>
-    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/HTMLInclude.js"></script>
     <script src="scripts/site.js" defer></script>
 </body>
 </html>

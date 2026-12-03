@@ -1,23 +1,16 @@
 "use strict";
 
-// These include targets are the shared header and footer components used on every page.
-const componentLoads = Array.from(document.querySelectorAll("[data-component]"), async (placeholder) => {
-    const componentName = placeholder.dataset.component;
-    const response = await fetch(`components/${componentName}.html`);
-    if (response.ok) {
-        placeholder.outerHTML = await response.text();
-    }
-});
-
-// Wait for the shared footer before setting its page-specific validator links.
-Promise.all(componentLoads).then(() => {
+// The shared include loader signals when the footer has been inserted.
+function updateValidatorLinks() {
     const htmlValidator = document.querySelector("#html-validator");
     const cssValidator = document.querySelector("#css-validator");
     if (htmlValidator && cssValidator) {
         htmlValidator.href = `https://validator.w3.org/nu/?doc=${encodeURIComponent(location.href)}`;
-        cssValidator.href = `https://jigsaw.w3.org/css-validator/validator?uri=${encodeURIComponent(new URL("styles/moonlight.css", location.href).href)}`;
+        cssValidator.href = `https://jigsaw.w3.org/css-validator/validator?uri=${encodeURIComponent(new URL("styles/default.css", location.href).href)}`;
     }
-});
+}
+updateValidatorLinks();
+document.addEventListener("componentsloaded", updateValidatorLinks, { once: true });
 
 // The home gallery updates one image and caption at a time for a lightweight slideshow.
 const gallery = document.querySelector("#field-gallery");

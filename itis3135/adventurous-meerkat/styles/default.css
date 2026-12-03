@@ -1,6 +1,7 @@
-/* Purposeful classes: brand-mark identifies the masthead label, hero-grid places copy beside its image,
+/* Purposeful classes: brand-mark identifies the masthead label, site-descriptor names the business format,
+   hero-grid places copy beside its image,
    eyebrow labels section context, gallery-controls groups slideshow buttons, field-form lays out estimator controls,
-   and llama-badge positions the decorative llama mascot. */
+   llama-badge positions the decorative llama mascot, and cloud-validator positions the HTML validation shortcut. */
 :root {
     color-scheme: dark;
     --night: #101b2b;
@@ -15,7 +16,8 @@
 * { box-sizing: border-box; }
 
 body {
-    margin: 0;
+    margin: 0 auto;
+    max-width: 1200px;
     background: radial-gradient(ellipse at 50% -10%, #334b60 0, var(--night) 55rem);
     color: var(--paper);
     font-family: "Trebuchet MS", Arial, sans-serif;
@@ -35,6 +37,14 @@ header {
     font-weight: 800;
     letter-spacing: .18em;
     text-transform: uppercase;
+}
+
+.site-descriptor {
+    margin: 0 auto .3rem;
+    color: var(--gold);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.4rem;
+    letter-spacing: .04em;
 }
 
 h2, h3 {
@@ -153,9 +163,25 @@ footer p { margin: .35rem auto; }
     line-height: 1;
 }
 
+.cloud-validator {
+    position: fixed;
+    z-index: 5;
+    left: 1.25rem;
+    bottom: 1.25rem;
+    display: block;
+    width: 4.5rem;
+    padding: .35rem;
+    border-radius: .6rem;
+    background: #101b2b;
+    filter: drop-shadow(0 0 .55rem #44d17a);
+}
+
+.cloud-validator img { display: block; width: 100%; height: auto; }
+
 @media (max-width: 720px) {
     header { padding: 1.5rem .8rem 1.2rem; }
     main { width: min(100% - 1.2rem, 1100px); margin: 1.2rem auto 2rem; }
     .hero-grid { grid-template-columns: 1fr; }
     .llama-badge { right: .7rem; bottom: .7rem; width: 3.5rem; height: 3.5rem; font-size: 1.8rem; }
+    .cloud-validator { left: .7rem; bottom: .7rem; width: 3.8rem; }
 }

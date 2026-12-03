@@ -5,17 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Find the Adventurous Meerkat Moonlight Field Club's pop-up trail meetups around the neighborhood.">
     <title>Adventurous Meerkat: Find Us</title>
-    <link rel="stylesheet" href="styles/moonlight.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous" defer></script>
 </head>
 <body>
     <!-- This div is a mount point for the shared header component, keeping navigation consistent across pages. -->
-    <div data-component="header"></div>
+    <div data-include="components/header.html"></div>
     <main>
+        <h2>Adventurous Meerkat: Find Us</h2>
         <article class="hero-grid">
             <!-- This div groups the location copy into the text column beside its illustration; hero-grid controls their layout. -->
             <div>
                 <p class="eyebrow">Where the field club goes</p>
-                <h2>Adventurous Meerkat: Find Us</h2>
                 <p>We are a traveling field station rather than a storefront. Our sample routes meet at familiar public spaces around the Charlotte area, then follow established paths with clear turn-around points and easy ways back to the trailhead.</p>
                 <p>Each event listing includes its exact meeting point, estimated walking distance, accessibility notes, and parking details. Guests receive the location before the outing so they can choose the route that suits their group.</p>
             </div>
@@ -25,7 +27,7 @@
             </figure>
         </article>
         <section>
-            <h3>Choose a sample meetup</h3>
+            <h3>Choose a Sample Meetup</h3>
             <p>These fictional locations demonstrate how our event notes help guests plan ahead.</p>
             <!-- The trail-select id connects this select to the script that refreshes the matching meetup note. -->
             <label for="trail-select">Meetup style
@@ -40,8 +42,8 @@
         </section>
     </main>
     <!-- This div is a mount point for the shared footer component, keeping the designer credit consistent. -->
-    <div data-component="footer"></div>
-    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/HTMLInclude.js"></script>
     <script src="scripts/site.js" defer></script>
 </body>
 </html>
