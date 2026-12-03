@@ -8,7 +8,7 @@
         try {
             const response = await fetch(new URL(componentPath, document.baseURI));
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
-            placeholder.innerHTML = await response.text();
+            placeholder.outerHTML = await response.text();
         } catch (error) {
             console.error(`Unable to load component ${componentPath}:`, error);
         }
