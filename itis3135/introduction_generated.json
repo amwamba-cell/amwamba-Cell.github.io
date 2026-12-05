@@ -1,0 +1,80 @@
+{
+  "firstName": "Angie",
+  "middleName": "",
+  "nickname": "",
+  "lastName": "Mwamba",
+  "acknowledgment": "I understand that this is a public webpage and that anything I put here can be seen by anyone",
+  "signature": "ATM",
+  "date": "9/17/26",
+  "adjective": "Adventurous",
+  "animal": "Meerkat",
+  "divider": "~",
+  "picture": "images/p2.jpeg",
+  "pictureAlt": "Professional portrait of Ange Mwamba",
+  "caption": "Mood after Church",
+  "statement": "I'm a senior at UNC Charlotte in the College of Computing and Informatics, pursuing a B.A. in Computer Science with a Human-Computer Interaction concentration, plus a Project Management Certificate. I also run Lux Events & Photography LLC, an event rental and photography business. Between school and running my own business, I've learned to move quickly between technical problem-solving and client-facing work.",
+  "bullet0": "I was born and raised in the Democratic Republic of Congo.",
+  "bullet1": "Events business owner and a flex worker.",
+  "bullet2": "I am a transfer student from CPCC since August 2025 and a current senior.",
+  "bullet3": "MacBook Pro M3, macOS Tahoe 26.6.2.",
+  "bullet4": "My desk at my home office, where I normally do my homework.",
+  "bullet5": "The computer from my school library, or my husband's computer.",
+  "quote": "I can do all things through Christ who strengthens me",
+  "author": "Philippians 4:13",
+  "funny": "",
+  "share": "",
+  "courses": [
+    {
+      "department": "ITIS",
+      "number": "3135",
+      "name": "Front-End Web App Development",
+      "reason": "I want to build a strong technical foundation to complement my HCI concentration."
+    },
+    {
+      "department": "ITIS",
+      "number": "3140",
+      "name": "User Experiences",
+      "reason": "Directly supports my concentration and gives me hands-on methods for research and design."
+    },
+    {
+      "department": "PROS",
+      "number": "2101",
+      "name": "Project Management",
+      "reason": "Pairs with the Project Management certification I'm completing and gives me formal grounding for the client work I already do at Lux Events."
+    },
+    {
+      "department": "STAT",
+      "number": "1220",
+      "name": "Elements of Statistics I",
+      "reason": "Useful for data-driven decision-making, both in coursework and in running my business."
+    },
+    {
+      "department": "ITIS",
+      "number": "4214",
+      "name": "Usable Security and Privacy",
+      "reason": "Course requirement, and relevant since I handle client data."
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/amwamba-cell"
+    },
+    {
+      "label": "GitHub.io",
+      "url": "https://amwamba-cell.github.io/"
+    },
+    {
+      "label": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/angie_mwamba"
+    },
+    {
+      "label": "Codecademy",
+      "url": "https://www.codecademy.com/profiles/angie_mwamba"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/angie-mwamba-a12818387/"
+    }
+  ]
+}
