@@ -2,7 +2,7 @@
 
 ## Website specifications
 
-The business site lives in its own `adventurous-meerkat/` folder. It uses a distinct midnight field-guide visual style and has six linked pages: Home, Our Story, Field Stations, Night Calendar, Find Us, and Plan a Night. Every page uses the shared header and footer components, its own page title and mascot-bearing `h2`, a stylesheet, at least two paragraphs, and an image. The footer identifies Ange Mwamba as the designer and includes HTML and CSS validator links.
+The business site lives in its own `adventurous-meerkat/` folder. It uses a distinct midnight field-guide visual style and has six linked pages: Home, Our Story, Field Stations, Night Calendar, Find Us, and Plan a Night. Every page uses the shared header and footer components, a title combining the business name and page name, a page-name `h2`, a stylesheet, at least two paragraphs, and an image. The footer identifies Ange Mwamba as the designer and includes HTML and CSS validator links.
 
 The mascot name remains **Adventurous Meerkat**: “Adventurous” begins with the first-name initial A, and “Meerkat” begins with the surname initial M. The imaginary business is a small mobile twilight trail and stargazing pop-up. Its tagline, *Small lights, long stories, no rush.*, appears in the shared header.
 
