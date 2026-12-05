@@ -1,6 +1,5 @@
 "use strict";
 
-// The shared include loader signals when the footer has been inserted.
 function updateValidatorLinks() {
     const htmlValidator = document.querySelector("#html-validator");
     const cssValidator = document.querySelector("#css-validator");
@@ -10,7 +9,6 @@ function updateValidatorLinks() {
     }
 }
 updateValidatorLinks();
-document.addEventListener("componentsloaded", updateValidatorLinks, { once: true });
 
 // The home gallery updates one image and caption at a time for a lightweight slideshow.
 const gallery = document.querySelector("#field-gallery");
