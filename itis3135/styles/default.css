@@ -405,7 +405,7 @@ footer p {
     padding: 0.25rem;
 }
 
-.introduction-card p.introduction-card-label {
+.introduction-card-label {
     color: #5a3e2b;
     font-size: 0.85rem;
     font-weight: 700;
@@ -420,12 +420,42 @@ footer p {
     font-size: 1.35rem;
     margin: 0.25rem 0 0.75rem;
     overflow-wrap: anywhere;
-    text-align: left;
+    text-align: center;
 }
 
 .introduction-card p {
     margin: 0.5rem 0;
-    text-align: left;
+    text-align: center;
+}
+
+.introduction-adjective {
+    color: hwb(24 17% 65%);
+    font-size: 1.15rem;
+}
+
+.introduction-mascot {
+    color: #b0a384;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.introduction-quote {
+    background-color: #f2e7d0;
+    border-left: 5px solid #97887b;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-style: italic;
+    margin: 1.25rem 0;
+    padding: 0.75rem;
+    text-align: center;
+}
+
+.introduction-quote-author {
+    font-weight: 700;
+}
+
+.introduction-share {
+    font-size: 1.1rem;
 }
 
 .inventory-table {

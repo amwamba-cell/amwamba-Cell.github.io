@@ -13,10 +13,18 @@ function makeTextElement(tagName, className, text) {
     return element;
 }
 
+function firstText(...values) {
+    return values.find((value) => typeof value === "string" && value.trim()) || "";
+}
+
 function makeIntroductionCard(record) {
     const introduction = record.introductionData;
-    const fullName = [introduction.firstName, introduction.lastName].filter(Boolean).join(" ");
-    const mascot = [introduction.adjectives, introduction.animal].filter(Boolean).join(" ");
+    const fullName = [introduction.firstName, introduction.nickname ? `"${introduction.nickname}"` : "", introduction.lastName].filter(Boolean).join(" ");
+    const adjective = firstText(introduction.adjectives);
+    const animal = firstText(introduction.animal);
+    const quote = firstText(introduction.quote);
+    const quoteAuthor = firstText(introduction.quoteAuthor, introduction.author);
+    const sharedFact = firstText(introduction.share, introduction.somethingToShare, introduction.funny, introduction.funnyItem);
     const firstCourse = Array.isArray(introduction.courses) ? introduction.courses[0] : null;
     const courseName = firstCourse && firstCourse.courseTitle ? firstCourse.courseTitle : "Course not listed";
     const listItem = document.createElement("li");
@@ -38,11 +46,27 @@ function makeIntroductionCard(record) {
     }
     article.append(makeTextElement("h3", "introduction-card-name", fullName || "Classmate"));
 
-    if (mascot) {
+    if (adjective) {
+        article.append(makeTextElement("p", "introduction-adjective", adjective));
+    }
+
+    if (animal) {
         const mascotLine = document.createElement("p");
+        mascotLine.className = "introduction-mascot";
         mascotLine.append(makeTextElement("strong", "", "Mascot: "));
-        mascotLine.append(document.createTextNode(mascot));
+        mascotLine.append(document.createTextNode(animal));
         article.append(mascotLine);
+    }
+
+    if (quote) {
+        article.append(makeTextElement("blockquote", "introduction-quote", `“${quote}”`));
+        if (quoteAuthor) {
+            article.append(makeTextElement("p", "introduction-quote-author", `— ${quoteAuthor}`));
+        }
+    }
+
+    if (sharedFact) {
+        article.append(makeTextElement("p", "introduction-share", sharedFact));
     }
 
     const courseLine = document.createElement("p");
@@ -50,7 +74,7 @@ function makeIntroductionCard(record) {
     courseLine.append(document.createTextNode(courseName));
     article.append(courseLine);
     listItem.append(article);
-    listItem.dataset.searchText = `${fullName} ${mascot} ${courseName}`.toLocaleLowerCase();
+    listItem.dataset.searchText = `${fullName} ${adjective} ${animal} ${quote} ${sharedFact} ${courseName}`.toLocaleLowerCase();
     return listItem;
 }
 
@@ -97,12 +121,15 @@ async function loadIntroductions() {
             .map((record) => {
                 const introduction = record.introductionData;
                 const fullName = [introduction.firstName, introduction.lastName].filter(Boolean).join(" ");
-                const mascot = [introduction.adjectives, introduction.animal].filter(Boolean).join(" ");
+                const adjective = firstText(introduction.adjectives);
+                const animal = firstText(introduction.animal);
                 const firstCourse = Array.isArray(introduction.courses) ? introduction.courses[0] : null;
                 const courseName = firstCourse && firstCourse.courseTitle ? firstCourse.courseTitle : "Course not listed";
+                const quote = firstText(introduction.quote);
+                const sharedFact = firstText(introduction.share, introduction.somethingToShare, introduction.funny, introduction.funnyItem);
                 return {
                     introductionData: introduction,
-                    searchText: `${fullName} ${mascot} ${courseName}`.toLocaleLowerCase()
+                    searchText: `${fullName} ${adjective} ${animal} ${quote} ${sharedFact} ${courseName}`.toLocaleLowerCase()
                 };
             })
             .sort((first, second) => {
