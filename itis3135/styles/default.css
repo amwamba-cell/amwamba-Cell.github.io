@@ -332,6 +332,97 @@ footer p {
     margin: 0.4rem 0;
 }
 
+.introductions-intro {
+    background-color: #fff8ef;
+    border: 1px solid #b88645;
+    border-radius: 8px;
+    margin-bottom: 1.25rem;
+    padding: 1rem;
+}
+
+.introductions-heading {
+    color: #5a3e2b;
+    margin-top: 0;
+}
+
+.introduction-search {
+    display: block;
+    font-weight: 700;
+    margin: 1rem 0;
+}
+
+.introduction-search input {
+    background-color: #fffdf8;
+    border: 1px solid #7c5517;
+    border-radius: 4px;
+    display: block;
+    font: inherit;
+    margin-top: 0.25rem;
+    padding: 0.45rem;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.introduction-status {
+    font-weight: 700;
+}
+
+.introduction-card {
+    background-color: #fff8ef;
+    border: 1px solid #b88645;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin: 1rem 0;
+    padding: 1rem;
+}
+
+.introduction-portrait {
+    border: 6px solid #a8b39a;
+    border-radius: 50%;
+    box-sizing: border-box;
+    display: block;
+    height: 200px;
+    margin: 0 auto 1rem;
+    object-fit: cover;
+    width: 200px;
+}
+
+.introduction-monogram {
+    align-items: center;
+    background-color: #e8d6bd;
+    border: 2px solid #b88645;
+    border-radius: 50%;
+    color: #5a3e2b;
+    display: inline-flex;
+    font-size: 1.2rem;
+    font-weight: 700;
+    justify-content: center;
+    min-height: 3rem;
+    min-width: 3rem;
+    box-sizing: border-box;
+    padding: 0.25rem;
+}
+
+.introduction-card-label {
+    color: #5a3e2b;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-top: 0.75rem;
+    text-transform: uppercase;
+}
+
+.introduction-card-name {
+    color: #7c5517;
+    font-size: 1.35rem;
+    margin: 0.25rem 0 0.75rem;
+    overflow-wrap: anywhere;
+}
+
+.introduction-card p {
+    margin: 0.5rem 0;
+}
+
 .inventory-table {
     border-collapse: collapse;
     margin: 1rem 0;
