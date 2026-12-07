@@ -420,10 +420,12 @@ footer p {
     font-size: 1.35rem;
     margin: 0.25rem 0 0.75rem;
     overflow-wrap: anywhere;
+    text-align: left;
 }
 
 .introduction-card p {
     margin: 0.5rem 0;
+    text-align: left;
 }
 
 .inventory-table {
