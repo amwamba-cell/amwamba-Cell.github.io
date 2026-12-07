@@ -25,6 +25,7 @@ function makeIntroductionCard(record) {
     const monogram = makeTextElement("span", "introduction-monogram", initials || "?");
     monogram.setAttribute("aria-hidden", "true");
     article.className = "introduction-card";
+    article.append(makeTextElement("p", "introduction-card-label", "Classmate field card"));
     if (typeof introduction.img === "string" && introduction.img.startsWith("data:image/")) {
         const portrait = document.createElement("img");
         portrait.className = "introduction-portrait";
@@ -35,7 +36,6 @@ function makeIntroductionCard(record) {
     } else {
         article.append(monogram);
     }
-    article.append(makeTextElement("p", "introduction-card-label", "Classmate field card"));
     article.append(makeTextElement("h3", "introduction-card-name", fullName || "Classmate"));
 
     if (mascot) {
