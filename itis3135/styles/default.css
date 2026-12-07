@@ -374,6 +374,7 @@ footer p {
     box-sizing: border-box;
     margin: 1rem 0;
     padding: 1rem;
+    text-align: center;
 }
 
 .introduction-portrait {
