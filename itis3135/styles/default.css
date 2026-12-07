@@ -377,8 +377,8 @@ footer p {
 }
 
 .introduction-portrait {
-    border: 6px solid #a8b39a;
-    border-radius: 50%;
+    border: 6px solid #b88645;
+    border-radius: 18px;
     box-sizing: border-box;
     display: block;
     height: 200px;
