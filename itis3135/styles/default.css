@@ -434,14 +434,14 @@ footer p {
 }
 
 .introduction-mascot {
-    color: #b0a384;
+    color: hwb(25 9% 67%);
     font-size: 1.15rem;
     font-weight: 700;
 }
 
 .introduction-quote {
     background-color: #f2e7d0;
-    border-left: 5px solid #97887b;
+    border-left: 5px solid hwb(24 17% 65%);
     border-radius: 8px;
     font-size: 1.1rem;
     font-style: italic;
