@@ -405,7 +405,7 @@ footer p {
     padding: 0.25rem;
 }
 
-.introduction-card-label {
+.introduction-card p.introduction-card-label {
     color: #5a3e2b;
     font-size: 0.85rem;
     font-weight: 700;
